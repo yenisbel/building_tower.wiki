@@ -1,4 +1,4 @@
-Welcome to the building_tower wiki!
+Welcome to the building_tower wiki! [check here](https://yenisbel.github.io/building_tower/)
 Building Tower is  a light version based on the Tower Bloxx Skyscraper puzzle.
 Game Rule
 The following are the default game rule:
